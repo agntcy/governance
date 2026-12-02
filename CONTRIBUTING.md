@@ -39,16 +39,16 @@ You can read more detail about each role in the [Operating Model document](OPERA
 
 Current TSC members in alphabetical order:
 
-- John Cardente (Dell Technologies, @jcardente-dell)
 - Kevin Cogan (Red Hat, @kevincogan)
+- Sarah Evans (Dell Technologies, @sevansdell)
 - Luca Muscariello (Cisco, @muscariello)
 - John Parello (Cisco, @jparello)
 - Anant Patel (Oracle, @AnantPatel44)
 - Todd Segal (Google Cloud, @ToddSegal)
-- Hema Seshadri (Akamai)
 - Marcelo Yannuzi (Cisco, @mayannuz)
 
 Emeritus TSC members:
+- John Cardente (Dell Technologies, @jcardente-dell)
 - Michael Clifford (Red Hat, @MichaelClifford)
 - Egor Pushkin (Oracle, @egorpushkin)
 
