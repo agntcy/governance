@@ -45,13 +45,12 @@ Current TSC members in alphabetical order:
 - John Parello (Cisco, @jparello)
 - Anant Patel (Oracle, @AnantPatel44)
 - Todd Segal (Google Cloud, @ToddSegal)
-- Marcelo Yannuzi (Cisco, @mayannuz)
 
 Emeritus TSC members:
 - John Cardente (Dell Technologies, @jcardente-dell)
 - Michael Clifford (Red Hat, @MichaelClifford)
 - Egor Pushkin (Oracle, @egorpushkin)
-
+- Marcelo Yannuzi (Cisco, @mayannuz)
 ## Working Groups
 
 Working groups exist to delegate technical decision-making across the complete multi-agent software lifecycle: they are responsible for the design and implementation of large architectural aspects of the overall AGNTCY project. Working groups operate with a fair amount of autonomy within the broader scope of the project. The [Technical Steering Committee](#technical-steering-committee-members) is responsible for approving the creation of working groups to handle specific scopes of authority, spanning several sub-projects. The processes that govern working group formation, operation, and dissolution are defined per the [working group processes](WORKING-GROUP-PROCESSES.md) documentation. Contributions made under the direction and authority of working groups are expected to conform to the same processes defined in the AGNTCY [Operating Model](OPERATING_MODEL.md) document.
